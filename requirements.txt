@@ -1,0 +1,13 @@
+# Micrograd / NN Zero to Hero (Karpathy video)
+# https://www.youtube.com/watch?v=VMj-3S1tku0
+
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.0.0
+
+# Visualization (for draw_dot in micrograd)
+graphviz>=0.20.0
+
+# Optional: for "doing the same thing in PyTorch" comparison (~video 39:31)
+# torch>=2.0.0
+# Uncomment above if you want to run the PyTorch comparison section
